@@ -1,0 +1,230 @@
+{
+    "mainContent": [
+        {
+            "title": "SIMRS",
+            "subtitle": "Sistem Informasi Manajemen Rumah Sakit. Rumah Sakit TK. II Iskandar Muda Banda Aceh.",
+            "image": "img\/medify.png",
+            "link": "http:\/\/192.168.10.50:8080\/",
+            "status": "active",
+            "note": "Aplikasi hanya dapat di buka dalam area Jaringan SIMRS Rumkit TK II IM Banda Aceh !"
+        },
+        {
+            "title": "SATUSEHAT",
+            "subtitle": "Media yang memungkinkan tenaga kesehatan untuk memperbarui profil mereka dengan informasi yang relevan, sebagai sarana untuk meningkatkan kualitas informasi yang dibagikan di seluruh fasilitas kesehatan dan Kementerian Kesehatan.",
+            "image": "img\/Logo-Kementerian-Kesehatan-RI_01.png",
+            "link": "https:\/\/satusehat.kemkes.go.id\/sdmk\/login",
+            "status": "active",
+            "note": ""
+        }
+    ],
+    "subContent": [
+        {
+            "title": "SIM PEG",
+            "subtitle": "Sistem Informasi Pegawai Rumah Sakit TK. II Iskandar Muda.",
+            "image": "img\/simpeg.png",
+            "link": "https:\/\/simpeg.rsadim.com\/",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "SIM MUTU",
+            "subtitle": "Sistem Informasi Manajemen Mutu Rumah Sakit TK. II Iskandar Muda.",
+            "image": "img\/mutu.png",
+            "link": "https:\/\/simutu.rsadim.com\/",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "SIM REN",
+            "subtitle": "Sistem Informasi Manajemen Remonarasi Rumah Sakit TK. II Iskandar Muda..",
+            "image": "img\/ren.png",
+            "link": "",
+            "status": "modal_error",
+            "note": ""
+        },
+        {
+            "title": "E STOK",
+            "subtitle": "Sistem Informasi Manajemen Stok Barang Rumah Sakit TK. II Iskandar Muda.",
+            "image": "img\/stok.png",
+            "link": "https:\/\/estok.rsadim.com\/",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "SIGADIS",
+            "subtitle": "Sistem Informasi Arsip Tenaga Medis Rumah Sakit TK. II Iskandar Muda.",
+            "image": "img\/sigadis.png",
+            "link": "https:\/\/sigadis.rsadim.com\/",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "E OFFICE",
+            "subtitle": "Sistem Informasi Manajemen Rumah Sakit TK. II Iskandar Muda.",
+            "image": "img\/office.png",
+            "link": "",
+            "status": "modal_error",
+            "note": ""
+        },
+        {
+            "title": "E ADM",
+            "subtitle": "Sistem Informasi Manajemen Administrasi Rumah Sakit TK. II Iskandar Muda..",
+            "image": "img\/adm.png",
+            "link": "",
+            "status": "modal_error",
+            "note": ""
+        },
+        {
+            "title": "E SURAT",
+            "subtitle": "Sistem Informasi Manajemen Rumah Sakit TK. II Iskandar Muda.",
+            "image": "img\/surat.png",
+            "link": "",
+            "status": "modal_error",
+            "note": ""
+        },
+        {
+            "title": "SIPNAP",
+            "subtitle": "Sistem Informasi Pelaporan Penggunaan Sediaan Jadi Narkotika & Psikotropika Nasional.",
+            "image": "img\/sipnap.png",
+            "link": "https:\/\/sipnap.kemkes.go.id\/",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "SIMONA",
+            "subtitle": "Sistem Informasi Monitoring dan Pembinaan Fasilitas Pelayanan Kefarmasian ",
+            "image": "img\/simona.png",
+            "link": "https:\/\/simona.kemkes.go.id\/",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "RKO FARMALKES",
+            "subtitle": "Rencana Kebutuhan Obat dan Pengendalian Farmasi.",
+            "image": "img\/farmasi.png",
+            "link": "",
+            "status": "modal_error",
+            "note": ""
+        },
+        {
+            "title": "SIRANAP",
+            "subtitle": "Sistem Informasi Rawat Inap",
+            "image": "img\/ranap.png",
+            "link": "https:\/\/yankes.kemkes.go.id\/app\/siranap\/",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "SIRS KEMKES",
+            "subtitle": "Sistem Informasi Rumah Sakit Online.",
+            "image": "img\/sirs.png",
+            "link": "https:\/\/sirs.kemkes.go.id\/fo\/login",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "ABSENSI RSTIM",
+            "subtitle": "Absensi Rumah Sakit TK II Iskandar Muda.",
+            "image": "img\/absent.png",
+            "link": "",
+            "status": "modal_error",
+            "note": ""
+        },
+        {
+            "title": "SITB (TB-DOTS)",
+            "subtitle": "Sistem Informasi Tuberkulosis",
+            "image": "img\/sitb.png",
+            "link": "http:\/\/etb12.sitb.id\/login",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "SIHA (HIV AIDS)",
+            "subtitle": "Sistem Informasi HIV\/AIDS dan IMS Online.",
+            "image": "img\/hiv.png",
+            "link": "https:\/\/siha.kemkes.go.id\/login_index.php",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "ERM (MEDICAL RECORD)",
+            "subtitle": "Sistem Informasi Rekam Medis Elektronik.",
+            "image": "img\/erm.png",
+            "link": "",
+            "status": "modal_error",
+            "note": ""
+        },
+        {
+            "title": "SISRUTE",
+            "subtitle": "Sistem Informasi Rujukan Terintegrasi.",
+            "image": "img\/rujukan.png",
+            "link": "https:\/\/sisrute.kemkes.go.id\/",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "SISMAL",
+            "subtitle": "Sistem Informasi Surveilans Malaria ",
+            "image": "img\/Logo-Kementerian-Kesehatan-RI_01.png",
+            "link": "https:\/\/sismal.kemkes.go.id\/login",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "ASIK",
+            "subtitle": "Aplikasi Sehat IndonesiaKu",
+            "image": "img\/Logo-Kementerian-Kesehatan-RI_01.png",
+            "link": "https:\/\/link.kemkes.go.id\/multi\/Links\/lists\/faqasik",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "MUTUFASYANKES",
+            "subtitle": "Aplikasi Indikator Mutu Fasyankes",
+            "image": "img\/Logo-Kementerian-Kesehatan-RI_01.png",
+            "link": "https:\/\/mutufasyankes.kemkes.go.id\/",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "SIGA",
+            "subtitle": "Portal Satu Data Keluarga Sistem Informasi Keluarga",
+            "image": "img\/bkkbn.png",
+            "link": "https:\/\/siga.bkkbn.go.id\/",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "PINTO",
+            "subtitle": "Sistem Layanan Informasi Satu Pintu",
+            "image": "img\/PINTO - Transp.png",
+            "link": "https:\/\/pinto.rsadim.com\/",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "SISKOMPERA",
+            "subtitle": "Sistem Penyampaian Informasi Kompetensi Tenaga Keperawatan",
+            "image": "img\/logo-rsim2.png",
+            "link": "https:\/\/siskompera.rsadim.com\/",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "DASHBOARD",
+            "subtitle": "Analisis Data dengan Sentuhan Visual",
+            "image": "img\/logo-rsim2.png",
+            "link": "https:\/\/dashboard.rsadim.com\/",
+            "status": "active",
+            "note": ""
+        },
+        {
+            "title": "SMILE PUSKESAD",
+            "subtitle": "Survei Meningkatkan Layanan dan Empati",
+            "image": "img\/HESTI-WIRA-SAKTI.jpg",
+            "link": "https:\/\/smilepuskesad.com\/kuisioner",
+            "status": "active",
+            "note": ""
+        }
+    ]
+}
